@@ -17,6 +17,6 @@ class User
 }
 
 $u = new User();
-
+/** New Comment added */
 $u->setName('sharif');
 $u->show();
