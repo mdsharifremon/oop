@@ -18,6 +18,5 @@ class User
 
 $u = new User();
 
-$u->setName('sharif');
 
 $u->show();
